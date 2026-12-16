@@ -78,6 +78,8 @@
     <string name="global_action_restart_download">Download</string>
     <!-- Button to restart the device into fastboot mode, within the Restart Options dialog -->
     <string name="global_action_restart_fastboot">Fastboot</string>
+    <!-- Button to restart SystemUI, within the Restart Options dialog -->
+    <string name="global_action_restart_systemui">Giao diện người dùng hệ thống</string>
     <!-- Restart progress dialog. This is shown if the user chooses to restart the device. -->
     <string name="global_action_restart_progress">Đang khởi động lại\u2026</string>
     <!-- Restart to recovery mode progress dialog. This is shown if the user chooses to restart the device. -->
@@ -88,8 +90,6 @@
     <string name="global_action_restart_download_progress">Đang khởi động lại vào chế độ download\u2026</string>
     <!-- Restart to fastboot mode progress dialog. This is shown if the user chooses to restart the device. -->
     <string name="global_action_restart_fastboot_progress">Đang khởi động lại vào chế độ fastbootd\u2026</string>
-    <!-- Button to restart SystemUI, within the Restart Options dialog -->
-    <string name="global_action_restart_systemui">Giao diện người dùng hệ thống</string>
     <!-- Name of the clock in status bar [CHAR LIMIT=30] -->
     <string name="clock">Đồng hồ</string>
     <!-- Indication on the keyguard that is shown when the device is charging with a dash charger. Should match keyguard_plugged_in_dash_charging [CHAR LIMIT=40]-->
@@ -160,12 +160,6 @@
     <string name="no_playing_apps">Không có ứng dụng nào đang phát âm thanh</string>
     <!-- Label for UI element which writes a clipboard-only screenshot to storage [CHAR LIMIT=30] -->
     <string name="screenshot_save_to_storage_label">Lưu vào bộ nhớ?</string>
-    <!-- Name of the roaming status bar icon. -->
-    <string name="status_bar_roaming">Chỉ báo chuyển vùng</string>
-    <!-- Name of the HD calling status bar icon. -->
-    <string name="status_bar_hd_calling">Cuộc gọi HD (VoLTE/VoNR)</string>
-    <!-- Name of the VoWiFi status bar icon. -->
-    <string name="status_bar_vowifi">Cuộc gọi Wi-Fi (VoWiFi)</string>
     <!-- Data usage info in QS footer -->
     <string name="usage_data">đã dùng hôm nay</string>
     <string name="usage_data_weekly">đã dùng trong tuần</string>
