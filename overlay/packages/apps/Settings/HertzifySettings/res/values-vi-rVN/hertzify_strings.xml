@@ -405,7 +405,7 @@
     <string name="spoof_pif_export_title">Xuất cấu hình PIF</string>
     <string name="spoof_pif_export_success">Đã xuất cấu hình</string>
     <string name="spoof_pif_export_failed">Không thể xuất cấu hình</string>
-    <string name="spoof_pif_delete_button">Xóa</string>
+    <string name="spoof_pif_delete_button">Delete PIF configuration</string>
     <string name="spoof_pif_delete_confirm_title">Xóa PIF đang dùng?</string>
     <string name="spoof_pif_delete_confirm_message">PIF này sẽ bị xóa vĩnh viễn.</string>
     <string name="spoof_pif_delete_success">Đã xóa PIF thành công</string>
