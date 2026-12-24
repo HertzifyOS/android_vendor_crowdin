@@ -63,7 +63,7 @@
     <string name="battery_health_over_voltage">Quá điện áp</string>
     <string name="battery_health_unspecified_failure">Lỗi không xác định</string>
     <string name="battery_health_cold">Mát</string>
-    <string name="battery_health_unknown">Không xác định</string>
+    <string name="battery_health_unknown">Không rõ</string>
     <!-- Battery Info: Temperature -->
     <string name="battery_temperature">Nhiệt độ</string>
     <!-- Battery Info: Voltage -->
@@ -109,7 +109,7 @@
     <string name="display_rotation_title">Cài đặt xoay</string>
     <string name="display_rotation_enabled">Tự động xoay được bật</string>
     <string name="display_rotation_disabled">Tự động xoay đã tắt</string>
-    <string name="display_lockscreen_rotation_title">Màn hình khoá</string>
+    <string name="display_lockscreen_rotation_title">Màn hình khóa</string>
     <string name="display_rotation_unit">độ</string>
     <string name="display_rotation_category_title">Chế độ xoay</string>
     <string name="display_rotation_0_title">0 độ</string>
