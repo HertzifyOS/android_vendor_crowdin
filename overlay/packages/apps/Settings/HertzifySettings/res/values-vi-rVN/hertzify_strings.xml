@@ -311,7 +311,8 @@
     <string name="obscura_force_data_isolation_desc">Cách ly vùng lưu trữ dữ liệu nội bộ của ứng dụng</string>
     <string name="obscura_spoof_title">Giả lập cài đặt &amp; ẩn danh</string>
     <string name="obscura_spoof_subtitle">Che giấu trạng thái môi trường nhà phát triển và bảo mật khỏi ứng dụng này.</string>
-    <string name="obscura_toggle_all_spoofs">Bật/tắt tất cả giả lập</string>
+    <string name="obscura_enable_all">Enable all</string>
+    <string name="obscura_disable_all">Disable all</string>
     <string name="obscura_spoof_adb">Giả lập gỡ lỗi ADB</string>
     <string name="obscura_spoof_dev_options">Giả lập tùy chọn nhà phát triển</string>
     <string name="obscura_spoof_wireless_debug">Giả lập gỡ lỗi không dây</string>
