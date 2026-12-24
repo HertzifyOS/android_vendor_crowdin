@@ -311,7 +311,8 @@
     <string name="obscura_force_data_isolation_desc">Isolate internal app data storage</string>
     <string name="obscura_spoof_title">Settings Spoofing &amp; Stealth</string>
     <string name="obscura_spoof_subtitle">Conceal developer environment and security states from this app.</string>
-    <string name="obscura_toggle_all_spoofs">Toggle All Spoofs</string>
+    <string name="obscura_enable_all">Enable all</string>
+    <string name="obscura_disable_all">Disable all</string>
     <string name="obscura_spoof_adb">Spoof ADB Debugging</string>
     <string name="obscura_spoof_dev_options">Spoof Developer Options</string>
     <string name="obscura_spoof_wireless_debug">Spoof Wireless Debugging</string>
