@@ -460,7 +460,7 @@
     <string name="spoof_pif_export_title">Export PIF configuration</string>
     <string name="spoof_pif_export_success">Configuration exported</string>
     <string name="spoof_pif_export_failed">Failed to export configuration</string>
-    <string name="spoof_pif_delete_button">Delete</string>
+    <string name="spoof_pif_delete_button">Delete PIF configuration</string>
     <string name="spoof_pif_delete_confirm_title">Delete active PIF?</string>
     <string name="spoof_pif_delete_confirm_message">This PIF will be permanently deleted.</string>
     <string name="spoof_pif_delete_success">PIF deleted successfully</string>
